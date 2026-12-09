@@ -1,0 +1,12 @@
+[
+  {
+    "title": "submit assignment",
+    "category": "work",
+    "completed": false
+  },
+  {
+    "title": "buy groceries",
+    "category": "personal",
+    "completed": false
+  }
+]

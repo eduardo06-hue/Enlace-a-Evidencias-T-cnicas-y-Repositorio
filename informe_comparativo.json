@@ -1,0 +1,663 @@
+{
+    "fecha": "2026-12-08T20:30:28",
+    "bandit_version": "desconocida",
+    "nota": "Solo se aplican correcciones conservadoras. Los casos restantes requieren revision manual.",
+    "repositorios": {
+        "learn-rpsCLI-main": {
+            "reporte_base": "reporte_bandit1.json",
+            "correcciones_automaticas": [],
+            "antes": {
+                "high": 1,
+                "medium": 0,
+                "low": 3,
+                "total": 4,
+                "loc": 92,
+                "densidad_por_1000_loc": 43.48,
+                "errores_analisis": []
+            },
+            "despues": {
+                "high": 0,
+                "medium": 0,
+                "low": 1,
+                "total": 1,
+                "loc": 91,
+                "densidad_por_1000_loc": 10.99,
+                "errores_analisis": []
+            },
+            "variacion_porcentual_hallazgos": 75.0,
+            "hallazgos_pendientes": [
+                {
+                    "regla": "B311",
+                    "severidad": "LOW",
+                    "confianza": "HIGH",
+                    "archivo": ".\\rock-paper-scissor.py",
+                    "linea": 21,
+                    "descripcion": "Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+                    "accion_sugerida": "Conservar si es aleatoriedad no criptografica; usar secrets solo si el valor protege acceso o informacion."
+                }
+            ]
+        },
+        "LIBRARY_MANAGEMENT_SYSTEM-main": {
+            "reporte_base": "reporte_bandit2.json",
+            "correcciones_automaticas": [],
+            "antes": {
+                "high": 0,
+                "medium": 7,
+                "low": 6,
+                "total": 13,
+                "loc": 714,
+                "densidad_por_1000_loc": 18.21,
+                "errores_analisis": []
+            },
+            "despues": {
+                "high": 0,
+                "medium": 7,
+                "low": 6,
+                "total": 13,
+                "loc": 714,
+                "densidad_por_1000_loc": 18.21,
+                "errores_analisis": []
+            },
+            "variacion_porcentual_hallazgos": 0.0,
+            "hallazgos_pendientes": [
+                {
+                    "regla": "B106",
+                    "severidad": "LOW",
+                    "confianza": "MEDIUM",
+                    "archivo": ".\\Admin.py",
+                    "linea": 2,
+                    "descripcion": "Possible hardcoded password: 'default'",
+                    "accion_sugerida": "Revisar credenciales de base de datos; no sustituirlas automaticamente sin configurar el entorno."
+                },
+                {
+                    "regla": "B608",
+                    "severidad": "MEDIUM",
+                    "confianza": "MEDIUM",
+                    "archivo": ".\\Admin.py",
+                    "linea": 44,
+                    "descripcion": "Possible SQL injection vector through string-based query construction.",
+                    "accion_sugerida": "Reescribir la consulta SQL con parametros preparados (%s y tupla de valores en mysql.connector)."
+                },
+                {
+                    "regla": "B608",
+                    "severidad": "MEDIUM",
+                    "confianza": "MEDIUM",
+                    "archivo": ".\\Admin.py",
+                    "linea": 55,
+                    "descripcion": "Possible SQL injection vector through string-based query construction.",
+                    "accion_sugerida": "Reescribir la consulta SQL con parametros preparados (%s y tupla de valores en mysql.connector)."
+                },
+                {
+                    "regla": "B106",
+                    "severidad": "LOW",
+                    "confianza": "MEDIUM",
+                    "archivo": ".\\Books.py",
+                    "linea": 2,
+                    "descripcion": "Possible hardcoded password: 'default'",
+                    "accion_sugerida": "Revisar credenciales de base de datos; no sustituirlas automaticamente sin configurar el entorno."
+                },
+                {
+                    "regla": "B608",
+                    "severidad": "MEDIUM",
+                    "confianza": "MEDIUM",
+                    "archivo": ".\\Books.py",
+                    "linea": 54,
+                    "descripcion": "Possible SQL injection vector through string-based query construction.",
+                    "accion_sugerida": "Reescribir la consulta SQL con parametros preparados (%s y tupla de valores en mysql.connector)."
+                },
+                {
+                    "regla": "B608",
+                    "severidad": "MEDIUM",
+                    "confianza": "MEDIUM",
+                    "archivo": ".\\Books.py",
+                    "linea": 133,
+                    "descripcion": "Possible SQL injection vector through string-based query construction.",
+                    "accion_sugerida": "Reescribir la consulta SQL con parametros preparados (%s y tupla de valores en mysql.connector)."
+                },
+                {
+                    "regla": "B608",
+                    "severidad": "MEDIUM",
+                    "confianza": "MEDIUM",
+                    "archivo": ".\\Books.py",
+                    "linea": 180,
+                    "descripcion": "Possible SQL injection vector through string-based query construction.",
+                    "accion_sugerida": "Reescribir la consulta SQL con parametros preparados (%s y tupla de valores en mysql.connector)."
+                },
+                {
+                    "regla": "B106",
+                    "severidad": "LOW",
+                    "confianza": "MEDIUM",
+                    "archivo": ".\\Login.py",
+                    "linea": 6,
+                    "descripcion": "Possible hardcoded password: 'default'",
+                    "accion_sugerida": "Revisar credenciales de base de datos; no sustituirlas automaticamente sin configurar el entorno."
+                },
+                {
+                    "regla": "B106",
+                    "severidad": "LOW",
+                    "confianza": "MEDIUM",
+                    "archivo": ".\\Operations.py",
+                    "linea": 6,
+                    "descripcion": "Possible hardcoded password: 'default'",
+                    "accion_sugerida": "Revisar credenciales de base de datos; no sustituirlas automaticamente sin configurar el entorno."
+                },
+                {
+                    "regla": "B106",
+                    "severidad": "LOW",
+                    "confianza": "MEDIUM",
+                    "archivo": ".\\Tables.py",
+                    "linea": 3,
+                    "descripcion": "Possible hardcoded password: 'default'",
+                    "accion_sugerida": "Revisar credenciales de base de datos; no sustituirlas automaticamente sin configurar el entorno."
+                },
+                {
+                    "regla": "B106",
+                    "severidad": "LOW",
+                    "confianza": "MEDIUM",
+                    "archivo": ".\\User.py",
+                    "linea": 2,
+                    "descripcion": "Possible hardcoded password: 'default'",
+                    "accion_sugerida": "Revisar credenciales de base de datos; no sustituirlas automaticamente sin configurar el entorno."
+                },
+                {
+                    "regla": "B608",
+                    "severidad": "MEDIUM",
+                    "confianza": "MEDIUM",
+                    "archivo": ".\\User.py",
+                    "linea": 53,
+                    "descripcion": "Possible SQL injection vector through string-based query construction.",
+                    "accion_sugerida": "Reescribir la consulta SQL con parametros preparados (%s y tupla de valores en mysql.connector)."
+                },
+                {
+                    "regla": "B608",
+                    "severidad": "MEDIUM",
+                    "confianza": "MEDIUM",
+                    "archivo": ".\\User.py",
+                    "linea": 65,
+                    "descripcion": "Possible SQL injection vector through string-based query construction.",
+                    "accion_sugerida": "Reescribir la consulta SQL con parametros preparados (%s y tupla de valores en mysql.connector)."
+                }
+            ]
+        },
+        "Maze-Game-main": {
+            "reporte_base": "reporte_bandit3.json",
+            "correcciones_automaticas": [],
+            "antes": {
+                "high": 3,
+                "medium": 0,
+                "low": 3,
+                "total": 6,
+                "loc": 832,
+                "densidad_por_1000_loc": 7.21,
+                "errores_analisis": []
+            },
+            "despues": {
+                "high": 0,
+                "medium": 0,
+                "low": 3,
+                "total": 3,
+                "loc": 832,
+                "densidad_por_1000_loc": 3.61,
+                "errores_analisis": []
+            },
+            "variacion_porcentual_hallazgos": 50.0,
+            "hallazgos_pendientes": [
+                {
+                    "regla": "B404",
+                    "severidad": "LOW",
+                    "confianza": "HIGH",
+                    "archivo": ".\\MAZE1.py",
+                    "linea": 4,
+                    "descripcion": "Consider possible security implications associated with the subprocess module.",
+                    "accion_sugerida": "Revisar si subprocess es necesario; el aviso por importacion no implica por si solo una vulnerabilidad."
+                },
+                {
+                    "regla": "B404",
+                    "severidad": "LOW",
+                    "confianza": "HIGH",
+                    "archivo": ".\\commands.py",
+                    "linea": 7,
+                    "descripcion": "Consider possible security implications associated with the subprocess module.",
+                    "accion_sugerida": "Revisar si subprocess es necesario; el aviso por importacion no implica por si solo una vulnerabilidad."
+                },
+                {
+                    "regla": "B404",
+                    "severidad": "LOW",
+                    "confianza": "HIGH",
+                    "archivo": ".\\main.py",
+                    "linea": 5,
+                    "descripcion": "Consider possible security implications associated with the subprocess module.",
+                    "accion_sugerida": "Revisar si subprocess es necesario; el aviso por importacion no implica por si solo una vulnerabilidad."
+                }
+            ]
+        },
+        "mcmaster-course-tool-main": {
+            "reporte_base": "reporte_bandit4.json",
+            "correcciones_automaticas": [],
+            "antes": {
+                "high": 5,
+                "medium": 3,
+                "low": 1,
+                "total": 9,
+                "loc": 526,
+                "densidad_por_1000_loc": 17.11,
+                "errores_analisis": []
+            },
+            "despues": {
+                "high": 0,
+                "medium": 3,
+                "low": 1,
+                "total": 4,
+                "loc": 525,
+                "densidad_por_1000_loc": 7.62,
+                "errores_analisis": []
+            },
+            "variacion_porcentual_hallazgos": 55.56,
+            "hallazgos_pendientes": [
+                {
+                    "regla": "B405",
+                    "severidad": "LOW",
+                    "confianza": "HIGH",
+                    "archivo": ".\\scraper.py",
+                    "linea": 6,
+                    "descripcion": "Using xml.etree.ElementTree to parse untrusted XML data is known to be vulnerable to XML attacks. Replace xml.etree.ElementTree with the equivalent defusedxml package, or make sure defusedxml.defuse_stdlib() is called.",
+                    "accion_sugerida": "Usar defusedxml en lugar de xml.etree.ElementTree cuando se procese XML no confiable."
+                },
+                {
+                    "regla": "B113",
+                    "severidad": "MEDIUM",
+                    "confianza": "LOW",
+                    "archivo": ".\\scraper.py",
+                    "linea": 96,
+                    "descripcion": "Call to requests without timeout",
+                    "accion_sugerida": "Agregar timeout apropiado a la solicitud HTTP y probar el comportamiento ante demora."
+                },
+                {
+                    "regla": "B314",
+                    "severidad": "MEDIUM",
+                    "confianza": "HIGH",
+                    "archivo": ".\\scraper.py",
+                    "linea": 154,
+                    "descripcion": "Using xml.etree.ElementTree.fromstring to parse untrusted XML data is known to be vulnerable to XML attacks. Replace xml.etree.ElementTree.fromstring with its defusedxml equivalent function or make sure defusedxml.defuse_stdlib() is called",
+                    "accion_sugerida": "Usar defusedxml.ElementTree para analizar XML no confiable y comprobar la dependencia."
+                },
+                {
+                    "regla": "B314",
+                    "severidad": "MEDIUM",
+                    "confianza": "HIGH",
+                    "archivo": ".\\scraper.py",
+                    "linea": 196,
+                    "descripcion": "Using xml.etree.ElementTree.fromstring to parse untrusted XML data is known to be vulnerable to XML attacks. Replace xml.etree.ElementTree.fromstring with its defusedxml equivalent function or make sure defusedxml.defuse_stdlib() is called",
+                    "accion_sugerida": "Usar defusedxml.ElementTree para analizar XML no confiable y comprobar la dependencia."
+                }
+            ]
+        },
+        "Milk-Dairy-Management-System-main": {
+            "reporte_base": "reporte_bandit5.json",
+            "correcciones_automaticas": [],
+            "antes": {
+                "high": 1,
+                "medium": 0,
+                "low": 1,
+                "total": 2,
+                "loc": 306,
+                "densidad_por_1000_loc": 6.54,
+                "errores_analisis": []
+            },
+            "despues": {
+                "high": 0,
+                "medium": 0,
+                "low": 1,
+                "total": 1,
+                "loc": 306,
+                "densidad_por_1000_loc": 3.27,
+                "errores_analisis": []
+            },
+            "variacion_porcentual_hallazgos": 50.0,
+            "hallazgos_pendientes": [
+                {
+                    "regla": "B105",
+                    "severidad": "LOW",
+                    "confianza": "MEDIUM",
+                    "archivo": ".\\app.py",
+                    "linea": 9,
+                    "descripcion": "Possible hardcoded password: 'secret'",
+                    "accion_sugerida": "Revisar credenciales o secretos incrustados; moverlos a variables de entorno/configuracion segura."
+                }
+            ]
+        },
+        "Python-Airline-System-Project-main": {
+            "reporte_base": "reporte_bandit6.json",
+            "correcciones_automaticas": [],
+            "antes": {
+                "high": 1,
+                "medium": 0,
+                "low": 3,
+                "total": 4,
+                "loc": 1409,
+                "densidad_por_1000_loc": 2.84,
+                "errores_analisis": []
+            },
+            "despues": {
+                "high": 0,
+                "medium": 0,
+                "low": 3,
+                "total": 3,
+                "loc": 1409,
+                "densidad_por_1000_loc": 2.13,
+                "errores_analisis": []
+            },
+            "variacion_porcentual_hallazgos": 25.0,
+            "hallazgos_pendientes": [
+                {
+                    "regla": "B106",
+                    "severidad": "LOW",
+                    "confianza": "MEDIUM",
+                    "archivo": ".\\AIRLINE YARN!\\db_config.py",
+                    "linea": 49,
+                    "descripcion": "Possible hardcoded password: ''",
+                    "accion_sugerida": "Revisar credenciales de base de datos; no sustituirlas automaticamente sin configurar el entorno."
+                },
+                {
+                    "regla": "B110",
+                    "severidad": "LOW",
+                    "confianza": "HIGH",
+                    "archivo": ".\\AIRLINE YARN!\\g1_flights.py",
+                    "linea": 28,
+                    "descripcion": "Try, Except, Pass detected.",
+                    "accion_sugerida": "Revisar la excepcion y registrar o manejar el error; no dejar pass sin justificacion."
+                },
+                {
+                    "regla": "B311",
+                    "severidad": "LOW",
+                    "confianza": "HIGH",
+                    "archivo": ".\\AIRLINE YARN!\\g2_reservations.py",
+                    "linea": 141,
+                    "descripcion": "Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+                    "accion_sugerida": "Conservar si es aleatoriedad no criptografica; usar secrets solo si el valor protege acceso o informacion."
+                }
+            ]
+        },
+        "Python-master": {
+            "reporte_base": "reporte_bandit7.json",
+            "correcciones_automaticas": [],
+            "antes": {
+                "high": 2,
+                "medium": 1,
+                "low": 2,
+                "total": 5,
+                "loc": 962,
+                "densidad_por_1000_loc": 5.2,
+                "errores_analisis": []
+            },
+            "despues": {
+                "high": 2,
+                "medium": 1,
+                "low": 2,
+                "total": 5,
+                "loc": 962,
+                "densidad_por_1000_loc": 5.2,
+                "errores_analisis": []
+            },
+            "variacion_porcentual_hallazgos": 0.0,
+            "hallazgos_pendientes": [
+                {
+                    "regla": "B311",
+                    "severidad": "LOW",
+                    "confianza": "HIGH",
+                    "archivo": ".\\GenerateRandomNumber\\generate_random_numbers.py",
+                    "linea": 3,
+                    "descripcion": "Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+                    "accion_sugerida": "Conservar si es aleatoriedad no criptografica; usar secrets solo si el valor protege acceso o informacion."
+                },
+                {
+                    "regla": "B105",
+                    "severidad": "LOW",
+                    "confianza": "MEDIUM",
+                    "archivo": ".\\SshWithPython\\Config.py",
+                    "linea": 6,
+                    "descripcion": "Possible hardcoded password: 'pass'",
+                    "accion_sugerida": "Revisar credenciales o secretos incrustados; moverlos a variables de entorno/configuracion segura."
+                },
+                {
+                    "regla": "B507",
+                    "severidad": "HIGH",
+                    "confianza": "MEDIUM",
+                    "archivo": ".\\SshWithPython\\ShellHandler.py",
+                    "linea": 9,
+                    "descripcion": "Paramiko call with policy set to automatically trust the unknown host key.",
+                    "accion_sugerida": "Configurar verificacion de claves SSH conocidas; reemplazar AutoAddPolicy solo despues de registrar la clave legitima."
+                },
+                {
+                    "regla": "B507",
+                    "severidad": "HIGH",
+                    "confianza": "MEDIUM",
+                    "archivo": ".\\SshWithPython\\ssh_connector.py",
+                    "linea": 12,
+                    "descripcion": "Paramiko call with policy set to automatically trust the unknown host key.",
+                    "accion_sugerida": "Configurar verificacion de claves SSH conocidas; reemplazar AutoAddPolicy solo despues de registrar la clave legitima."
+                },
+                {
+                    "regla": "B601",
+                    "severidad": "MEDIUM",
+                    "confianza": "MEDIUM",
+                    "archivo": ".\\SshWithPython\\ssh_connector.py",
+                    "linea": 20,
+                    "descripcion": "Possible shell injection via Paramiko call, check inputs are properly sanitized.",
+                    "accion_sugerida": "Revisar el comando remoto y validar/evitar concatenacion de datos externos."
+                }
+            ]
+        },
+        "python-mini-projects-main": {
+            "reporte_base": "reporte_bandit8.json",
+            "correcciones_automaticas": [],
+            "antes": {
+                "high": 1,
+                "medium": 0,
+                "low": 1,
+                "total": 2,
+                "loc": 365,
+                "densidad_por_1000_loc": 5.48,
+                "errores_analisis": []
+            },
+            "despues": {
+                "high": 0,
+                "medium": 0,
+                "low": 1,
+                "total": 1,
+                "loc": 365,
+                "densidad_por_1000_loc": 2.74,
+                "errores_analisis": []
+            },
+            "variacion_porcentual_hallazgos": 50.0,
+            "hallazgos_pendientes": [
+                {
+                    "regla": "B311",
+                    "severidad": "LOW",
+                    "confianza": "HIGH",
+                    "archivo": ".\\number_guessing_game.py",
+                    "linea": 67,
+                    "descripcion": "Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+                    "accion_sugerida": "Conservar si es aleatoriedad no criptografica; usar secrets solo si el valor protege acceso o informacion."
+                }
+            ]
+        },
+        "Python-Programming-Practice-master": {
+            "reporte_base": "reporte_bandit9.json",
+            "correcciones_automaticas": [],
+            "antes": {
+                "high": 0,
+                "medium": 7,
+                "low": 3,
+                "total": 10,
+                "loc": 553,
+                "densidad_por_1000_loc": 18.08,
+                "errores_analisis": [
+                    {
+                        "filename": ".\\Day6\\q23.py",
+                        "reason": "syntax error while parsing AST from file"
+                    }
+                ]
+            },
+            "despues": {
+                "high": 0,
+                "medium": 6,
+                "low": 3,
+                "total": 9,
+                "loc": 553,
+                "densidad_por_1000_loc": 16.27,
+                "errores_analisis": [
+                    {
+                        "filename": ".\\Day6\\q23.py",
+                        "reason": "syntax error while parsing AST from file"
+                    }
+                ]
+            },
+            "variacion_porcentual_hallazgos": 10.0,
+            "hallazgos_pendientes": [
+                {
+                    "regla": "B311",
+                    "severidad": "LOW",
+                    "confianza": "HIGH",
+                    "archivo": ".\\Day12\\q45.py",
+                    "linea": 15,
+                    "descripcion": "Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+                    "accion_sugerida": "Conservar si es aleatoriedad no criptografica; usar secrets solo si el valor protege acceso o informacion."
+                },
+                {
+                    "regla": "B310",
+                    "severidad": "MEDIUM",
+                    "confianza": "HIGH",
+                    "archivo": ".\\Day16\\q55.py",
+                    "linea": 8,
+                    "descripcion": "Audit url open for permitted schemes. Allowing use of file:/ or custom schemes is often unexpected.",
+                    "accion_sugerida": "Validar que la URL use esquema HTTPS/HTTP permitido y que los parametros no permitan esquemas inesperados."
+                },
+                {
+                    "regla": "B113",
+                    "severidad": "MEDIUM",
+                    "confianza": "LOW",
+                    "archivo": ".\\Day16\\q56.py",
+                    "linea": 5,
+                    "descripcion": "Call to requests without timeout",
+                    "accion_sugerida": "Agregar timeout apropiado a la solicitud HTTP y probar el comportamiento ante demora."
+                },
+                {
+                    "regla": "B113",
+                    "severidad": "MEDIUM",
+                    "confianza": "LOW",
+                    "archivo": ".\\Day16\\q57.py",
+                    "linea": 4,
+                    "descripcion": "Call to requests without timeout",
+                    "accion_sugerida": "Agregar timeout apropiado a la solicitud HTTP y probar el comportamiento ante demora."
+                },
+                {
+                    "regla": "B113",
+                    "severidad": "MEDIUM",
+                    "confianza": "LOW",
+                    "archivo": ".\\Day17\\q58.py",
+                    "linea": 12,
+                    "descripcion": "Call to requests without timeout",
+                    "accion_sugerida": "Agregar timeout apropiado a la solicitud HTTP y probar el comportamiento ante demora."
+                },
+                {
+                    "regla": "B113",
+                    "severidad": "MEDIUM",
+                    "confianza": "LOW",
+                    "archivo": ".\\Day17\\q58.py",
+                    "linea": 20,
+                    "descripcion": "Call to requests without timeout",
+                    "accion_sugerida": "Agregar timeout apropiado a la solicitud HTTP y probar el comportamiento ante demora."
+                },
+                {
+                    "regla": "B311",
+                    "severidad": "LOW",
+                    "confianza": "HIGH",
+                    "archivo": ".\\Day6\\q22.py",
+                    "linea": 8,
+                    "descripcion": "Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+                    "accion_sugerida": "Conservar si es aleatoriedad no criptografica; usar secrets solo si el valor protege acceso o informacion."
+                },
+                {
+                    "regla": "B311",
+                    "severidad": "LOW",
+                    "confianza": "HIGH",
+                    "archivo": ".\\Day7\\q30.py",
+                    "linea": 7,
+                    "descripcion": "Standard pseudo-random generators are not suitable for security/cryptographic purposes.",
+                    "accion_sugerida": "Conservar si es aleatoriedad no criptografica; usar secrets solo si el valor protege acceso o informacion."
+                },
+                {
+                    "regla": "B113",
+                    "severidad": "MEDIUM",
+                    "confianza": "LOW",
+                    "archivo": ".\\Day8\\q31.py",
+                    "linea": 6,
+                    "descripcion": "Call to requests without timeout",
+                    "accion_sugerida": "Agregar timeout apropiado a la solicitud HTTP y probar el comportamiento ante demora."
+                }
+            ]
+        },
+        "weather-app-master": {
+            "reporte_base": "reporte_bandit10.json",
+            "correcciones_automaticas": [],
+            "antes": {
+                "high": 1,
+                "medium": 3,
+                "low": 1,
+                "total": 5,
+                "loc": 229,
+                "densidad_por_1000_loc": 21.83,
+                "errores_analisis": []
+            },
+            "despues": {
+                "high": 0,
+                "medium": 3,
+                "low": 1,
+                "total": 4,
+                "loc": 229,
+                "densidad_por_1000_loc": 17.47,
+                "errores_analisis": []
+            },
+            "variacion_porcentual_hallazgos": 20.0,
+            "hallazgos_pendientes": [
+                {
+                    "regla": "B310",
+                    "severidad": "MEDIUM",
+                    "confianza": "HIGH",
+                    "archivo": ".\\weather-django\\main\\views.py",
+                    "linea": 16,
+                    "descripcion": "Audit url open for permitted schemes. Allowing use of file:/ or custom schemes is often unexpected.",
+                    "accion_sugerida": "Validar que la URL use esquema HTTPS/HTTP permitido y que los parametros no permitan esquemas inesperados."
+                },
+                {
+                    "regla": "B105",
+                    "severidad": "LOW",
+                    "confianza": "MEDIUM",
+                    "archivo": ".\\weather-django\\weather\\settings.py",
+                    "linea": 23,
+                    "descripcion": "Possible hardcoded password: '_xeffu*))ivxq0*l)c7ci-&+_=pxh1&&gd9@atim=p)w1w-qv('",
+                    "accion_sugerida": "Revisar credenciales o secretos incrustados; moverlos a variables de entorno/configuracion segura."
+                },
+                {
+                    "regla": "B310",
+                    "severidad": "MEDIUM",
+                    "confianza": "HIGH",
+                    "archivo": ".\\weather-flask\\weather.py",
+                    "linea": 23,
+                    "descripcion": "Audit url open for permitted schemes. Allowing use of file:/ or custom schemes is often unexpected.",
+                    "accion_sugerida": "Validar que la URL use esquema HTTPS/HTTP permitido y que los parametros no permitan esquemas inesperados."
+                },
+                {
+                    "regla": "B113",
+                    "severidad": "MEDIUM",
+                    "confianza": "LOW",
+                    "archivo": ".\\weather-tkinter\\weather.py",
+                    "linea": 17,
+                    "descripcion": "Call to requests without timeout",
+                    "accion_sugerida": "Agregar timeout apropiado a la solicitud HTTP y probar el comportamiento ante demora."
+                }
+            ]
+        }
+    }
+}
